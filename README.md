@@ -110,6 +110,19 @@ npm run dev
 - Successfully integrated frontend and backend for real-time system monitoring.
 
 ---
+## Project Screenshots
+
+### Main Dashboard
+
+![Main Dashboard](Screenshots/Main Dashboard.png)
+
+### Process Monitoring
+
+![Process Monitoring](Screenshots/Process Monitoring.png)
+
+### FastAPI Swagger API
+
+![Swagger API](Screenshots/swagger-api.png)
 
 ## Author
 
